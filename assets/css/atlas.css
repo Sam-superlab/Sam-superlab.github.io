@@ -824,6 +824,21 @@ h1,h2,h3 {
 .page-research .page-introduction {
   color: var(--muted);
   font-size: 16px;
+  max-width: 62ch;
+}
+.page-research .page-masthead h1 {
+  font-size: clamp(52px, 7vw, 94px);
+}
+.page-research .content-section + .content-section {
+  margin-top: clamp(20px, 3vw, 36px);
+}
+.page-research .section-body > h3 {
+  scroll-margin-top: 110px;
+}
+.page-research .section-body > p.research-meta {
+  margin: -8px 0 16px;
+  color: var(--muted);
+  font-size: 11px;
 }
 .page-research .content-section:nth-of-type(-n+2),
 .page-projects .content-section,

@@ -43,6 +43,9 @@
             <p class="section-label mono"><span>06 / {{ page.title }}</span><span class="label-line"></span></p>
             <h1 id="{{ heading_id }}">Blog</h1>
             <p class="masthead-note">Thoughts, collected along the way</p>
+          {% when 'research' %}
+            <p class="section-label mono"><span>Papers &amp; talks</span><span class="label-line"></span></p>
+            <h1 id="{{ heading_id }}">{{ page.title }}</h1>
           {% else %}
             <h1 id="{{ heading_id }}">{{ page.title }}</h1>
           {% endcase %}
@@ -53,11 +56,11 @@
       {% endunless %}
       {% if page_kind == 'article' and page.url contains '/blogs/' %}<a class="article-back mono" href="{{ '/blogs/' | relative_url }}">← Back to the notebook</a>{% endif %}
       <div class="reading-layout">
-        {% if route contains '/blogs/' %}
+        {% if route contains '/blogs/' or page_kind == 'research' %}
           <aside class="page-index blog-index" aria-label="On this page" hidden>
             <details class="blog-index-details">
               <summary>On this page</summary>
-              <nav class="section-index" aria-label="Blog sections"></nav>
+              <nav class="section-index" aria-label="{% if page_kind == 'research' %}Research{% else %}Blog{% endif %} sections"></nav>
             </details>
           </aside>
         {% else %}
