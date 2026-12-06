@@ -15,7 +15,6 @@ Personal reflections on mathematics, learning, and life, arranged by date.
 
 ### November
 
-- [Ten Yuan · 十块钱](/blogs/ten-yuan/)
 - [Grief as the completion of love · 哀伤怎样让一份爱走到终点](/blogs/when-love-ends/)
 
 ## 2024 {#section}
