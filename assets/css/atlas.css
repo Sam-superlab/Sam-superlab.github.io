@@ -1076,24 +1076,6 @@ h1,h2,h3 {
   content:'↗';
   padding-left:35px;
 }
-.page-awards .section-body>ul {
-  list-style:none;
-  padding:0;
-  margin:0;
-}
-.page-awards .section-body>ul>li {
-  padding:18px 0;
-  margin:0;
-  border-top:1px solid var(--line);
-  font-size:17px;
-  display:flex;
-  gap:18px;
-}
-.page-awards .section-body>ul>li:before {
-  content:'↗';
-  color: var(--accent);
-  font-size:20px;
-}
 .page-hobbies .content-section {
   padding-top:30px;
   padding-bottom:35px;
@@ -1614,10 +1596,6 @@ h1,h2,h3 {
   }
   .page-projects .content-section p:last-child a:after {
     padding-left:20px;
-  }
-  .page-awards .section-body>ul>li {
-    font-size:14px;
-    gap:12px;
   }
   .page-home .content-section:first-of-type li a {
     font-size:13px;
